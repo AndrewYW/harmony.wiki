@@ -72,3 +72,19 @@ Servers/Members join table
 + `server_id` references `servers`
 + `user_id` references `users`
 + index on `[user_id, server_id] unique: true`
+
+## `roles`
+
+Server member roles join table
+
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `server_id`       | integer   | not null, indexed, foreign key |
+| `user_id`         | integer   | not null, indexed, foreign key |
+| `role_name`       | string    | not null                       | 
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `server_id` references `Servers`
++ `user_id` references `Users`
