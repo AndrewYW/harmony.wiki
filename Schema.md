@@ -5,7 +5,7 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
 | `username`        | string    | not null, indexed         |
-| `discriminator`   | string    | not null, indexed         |
+| `discriminator`   | string    | not null,                 |
 | `discord_id`      | integer   | not null, indexed, unique |
 | `image_url`       | string    | optional                  |
 | `email`           | string    | not null, indexed, unique |         
