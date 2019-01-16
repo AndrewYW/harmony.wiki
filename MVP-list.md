@@ -4,10 +4,10 @@ Bluebird, a Twitter clone, is a social media application that allows users to pu
 
 ### 1. Hosting on Heroku
 
-### 2. New account creation, login, and guest/demo login (04/04/2018, 2 days)
+### 2. New account creation, login, and guest/demo login
   + Users can sign up, sign in, log out
   + Users can use a demo login to try the site
-  + Users can't use any certain features without logging in
+  + Users can't use any features without logging in
   + Users have unique discord_id
   + Users may have an image avatar
 
