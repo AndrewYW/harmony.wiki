@@ -103,5 +103,4 @@
     },
     session: { currentUserId: 50}
   }
-
 ```
