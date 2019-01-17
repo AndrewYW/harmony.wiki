@@ -45,14 +45,13 @@
         id:20,
         name:"Not general voice",
         voice:true,
-        serverId:1        //maybe need to store current members of channel as well 
-                channelMessageIds:[  
-
-        ]
+        serverId:1,        //maybe need to store current members of channel as well 
+        channelMessageIds: []
       },
       25:{  
         id:25,
-        name:"Unpopular channel"        voice:false,
+        name:"Unpopular channel",
+        voice:false,
         serverId:2,
         channelMessageIds:[  
 
@@ -92,8 +91,8 @@
       },
       2000:{  
         id:2000,
-        username:"uncool guy"        < 
-                discriminator:"4444",
+        username:"uncool guy", 
+        discriminator:"4444",
         discordId:54321,
         image_url:'assets/images/boringguy.png',
         messageIds:[  
@@ -113,7 +112,7 @@
     }
   },
   ui:{  
-    loading:true    /false
+    loading:true/false
   },
   errors:{  
     login:[  
