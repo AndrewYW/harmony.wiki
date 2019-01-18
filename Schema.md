@@ -73,6 +73,7 @@ Servers/Members join table
 + `user_id` references `users`
 + index on `[user_id, server_id] unique: true`
 
+## BONUS 
 ## `roles`
 
 Server member roles join table
