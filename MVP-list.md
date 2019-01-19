@@ -1,7 +1,6 @@
 # MVP List
 
-Bluebird, a Twitter clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
-
+Harmony is a clone of Discord, a voice and text chat application. Users form communities by creating servers, with multiple text and voice channels in each.
 ### 1. Hosting on Heroku
 
 ### 2. New account creation, login, and guest/demo login
