@@ -21,7 +21,6 @@ Harmony is a clone of Discord, a voice and text chat application. Users form com
   + Users with permissions may create channels
   + Channels can be voice or text
   + Text channels can receive messages
-  + Voice channels transmit sound
   + Users must have permission to see restricted channels
 
 ### 5. Live chat
@@ -32,3 +31,9 @@ Harmony is a clone of Discord, a voice and text chat application. Users form com
   + Messages are only visible between two users
 
 ### 7. Production README
+
+### 8. Bonuses
+  + Adding voice chat functionality
+  + Adding categories to channels
+  + Adding simple music "bot"
+  + Adding Mentions
