@@ -1,11 +1,9 @@
 ## Component Structure
 
 + `Root`
+    + `NavBar`
     + `App`
-        + `NavBar`
         + Main components
-        + `Footer`
-
 ## Routes defined in `App` to render main components:
 
 #### Logged Out
