@@ -51,7 +51,7 @@
 | `server_id`       | integer   | not null, indexed, foreign key |
 | `discord_id`      | integer   | not null, indexed, unique      |
 | `name`            | string    | not null, indexed,             |
-| `voice`           | boolean   | not null,                      |   
+| `voice`           | boolean   | not null,                      | ##BONUS  
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
@@ -65,7 +65,8 @@ Servers/Members join table
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `server_id`       | integer   | not null, indexed, foreign key |
-| `user_id`         | integer   | not null, indexed, foreign key | 
+| `user_id`         | integer   | not null, indexed, foreign key |
+| `is_admin?`       | boolean   | not null, indexed              | 
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
