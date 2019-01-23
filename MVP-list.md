@@ -7,7 +7,6 @@ Harmony is a clone of Discord, a voice and text chat application. Users form com
   + Users can sign up, sign in, log out
   + Users can use a demo login to try the site
   + Users can't use any features without logging in
-  + Users have unique discord_id
   + Users may have an image avatar
 
 ### 3. Servers
