@@ -1,7 +1,7 @@
 Welcome to the Harmony wiki!
 
 # Harmony Design Documents
-[Harmony Live]()
+[Harmony Live](https://harmony-rb.herokuapp.com/)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
