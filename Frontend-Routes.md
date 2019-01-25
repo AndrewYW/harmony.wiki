@@ -16,7 +16,9 @@
 
 #### Logged In    
 + `/channels/@me`
-    + FriendsListIndex
+    + ServerList
+        + ServerItem
+    + FriendsListIndex [Same as ChannelList]
 + `/channels/@me/:discord_id`
     + ServerList
         + ServerItem
