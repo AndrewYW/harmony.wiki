@@ -25,7 +25,7 @@ Harmony is a clone of Discord, a voice and text chat application. Users form com
 ### 5. Live chat
   + Users with channel access see that channel's messages in real time
 
-### 6. Direct Messaging via private servers
+### 6. Direct Messaging via global private server
   + Users can send messages to other users in real time
   + Messages are only visible between two users
 
